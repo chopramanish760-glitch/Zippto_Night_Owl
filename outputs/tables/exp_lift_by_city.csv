@@ -1,0 +1,5 @@
+metric,control_mean,free_delivery_mean,diff,ci_95_low,ci_95_high,lift_pct,t_stat,p_value_welch,p_value_mannwhitney,city,ctrl_users,free_users
+Night orders/user (Bengaluru),0.6646,0.7359,0.0713,0.0208,0.1219,10.74,2.766,0.005675006976060507,0.6407388274508826,Bengaluru,7119,7255
+Night orders/user (Gurugram),0.628,0.7654,0.1374,0.0665,0.2083,21.88,3.799,0.00014618003468830246,0.07732003048599298,Gurugram,3798,3729
+Night orders/user (Hyderabad),0.6449,0.7124,0.0675,-0.0017,0.1367,10.47,1.913,0.05576614786711855,0.8498492743492705,Hyderabad,3731,3727
+Night orders/user (Mumbai),0.6503,0.7681,0.1178,0.0636,0.172,18.12,4.261,2.0505058669062275e-05,0.01821599987705107,Mumbai,6254,6387

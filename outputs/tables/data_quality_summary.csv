@@ -1,0 +1,8 @@
+step,rows_before,rows_removed,rows_after,notes
+0. Raw orders.csv,340249,0,340249,All raw records across 16 weeks
+1. Standardize city names,340249,0,340249,"102,359 rows normalized across 13 variants to 4 canonical cities"
+2. Convert UTC to IST,340249,0,340249,"102,224 legacy_pos UTC rows shifted +05:30 to IST"
+3. Remove duplicate order_id rows,340249,3702,336547,"1,133 exact + 2,569 cross-system/spelling duplicates"
+4. Remove QA test orders,336547,900,335647,"is_test=True (C_TEST_QA, ₹1 orders; 17 dup test rows already dropped in Step 3)"
+5. Link & separate REFUNDED rows,335647,10005,325642,"10,005 -R rows (+6h lag) matched 1:1 to DELIVERED parent orders"
+6. Exclude CANCELLED orders,325642,8661,316981,Final cleaned DELIVERED dataset across all 16 weeks
