@@ -194,9 +194,31 @@ Full statistical tables and balance diagnostics are documented in [experiment_an
 
 ---
 
-## 5. CFO Memo
+## 5. CFO Memo: Zippto Night Owl Strategic Decision
 
-See the standalone 1-page executive memorandum in [cfo_memo.md](cfo_memo.md) and [cfo_memo.pdf](cfo_memo.pdf).
+**To:** Chief Financial Officer, Zippto · **From:** Data Analytics · **Date:** November 2026 (Post-Week 16 Review)  
+**Subject:** Retain Night Owl in Bengaluru & Mumbai at Paid Delivery Fee (INR 25); End Free-Delivery Subsidy; Pause/Consolidate Gurugram & Hyderabad *(standalone 1-page copy in [cfo_memo.pdf](cfo_memo.pdf))*
+
+### Executive Decision
+
+**Do not shut down Night Owl uniformly, and do not continue the blanket free-delivery subsidy.** Zippto should immediately:
+1. **End the free-delivery test (`INR 0 -> INR 25` night delivery fee)** across all cities.
+2. **Continue 00:00–04:00 IST service in Bengaluru and Mumbai** (8 dark stores total), where paid-delivery unit economics are **already contribution-margin positive**.
+3. **Pause or consolidate Gurugram and Hyderabad night stores** (currently 4 stores/city operating at ~23 orders/store-night vs. 37.1 break-even) until demand density justifies fixed store overhead (`INR 2,300/store-night`).
+
+**Projected Financial Swing:** Shifting from the 8-week status quo (**`-INR 631,513`** loss, or `-INR 315.8K / 4 weeks`) to Bengaluru + Mumbai paid delivery generates **`+INR 67,564 / 4 weeks`** (`+INR 878K/year` annualized) across ~2,208 orders/week—a **`+INR 383K / 4-week` (`+INR 4.98M/year`) cash-flow improvement**.
+
+### Three Core Pieces of Evidence
+
+1. **Aggregate Night Losses Are Driven by the INR 0 Fee and Low-Density Cities, Not Broken Core Economics:** Across Weeks 9–16 (`29,343` night orders), Night Owl posted `-INR 21.52/order` vs. `+INR 97.17/order` during the day. Under `free_delivery`, every city loses cash (`-INR 32.91/order` overall; `-INR 518,522` total = **82.1% of net night burn**; `61.7 orders/store-night` break-even). Under `control` (`INR 25` fee, `37.1` orders/store-night break-even), **Bengaluru (`+INR 10.58/order`, 45.0/night)** and **Mumbai (`+INR 4.31/order`, 40.1/night)** are profitable, whereas **Gurugram (`-INR 37.14`, 23.4/night)** and **Hyderabad (`-INR 38.24`, 22.6/night)** drive **83.8% of total night losses**.
+2. **Free Delivery's +14.85% Experiment Lift Was a Short-Lived Novelty Effect That Collapsed to Zero by Week 16:** Weekly lift decayed `-4.26 pp/week` (`p = 0.0022`) from **`+36.57%` (Week 9)** and **`+27.19%` (Week 10)** to **`-0.03%` (Week 16, `p = 0.994`)**, while Week 9 cohort retention in Week 16 was actually higher in `control` (`33.5%`) than in `free_delivery` (`30.5%`).
+3. **Night Users Build a Nighttime Repeat Habit (85.72%), Not a Daytime Ordering Halo:** Both the randomized test (`+0.95%` day orders/user, `p = 0.275`) and Difference-in-Differences (`-0.053` day orders/user pre-vs-post, `p = 0.089`) reject daytime ordering spillover, and total weekly daytime volume stayed flat (`17,907/wk` pre vs. `18,048/wk` post).
+
+### Key Risks & Operational Guardrails
+
+- **Refund Exposure Risk (Critical):** Night refund rate is **`2.72%` of GMV vs. `1.81%` day**. If Zippto absorbs 100% of refunded goods rather than recovering from suppliers, Bengaluru control slips to `-INR 3.11/order` and Mumbai control to `-INR 9.21/order`. *Mitigation:* Tighten night picking/cold-chain QA and gate `NIGHT15` promos (`18%` usage) above `INR 650–700` baskets.
+- **SLA Illusion:** Night on-time rate (`80.31%` vs. `66.58%` day) relies on relaxing the promise from `10` to `15` minutes (`mean 12.51 min`; only `28.35%` arrive within `10` min).
+- **Store Density Discipline:** Re-evaluate any consolidated Gurugram/Hyderabad hub every 4 weeks against the `37.1 orders/store-night` break-even floor.
 
 ---
 
